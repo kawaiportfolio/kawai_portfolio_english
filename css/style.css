@@ -480,11 +480,6 @@ opacity:0;
   bottom: -15%;
 }
 
-.studio_url_movie{
-  display: block;
-  margin-bottom: -25px;
-}
-
 .studio_url:hover{
   color: #d68383;
 }
